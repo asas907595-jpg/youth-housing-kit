@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /tests/
+
+Sitemap: https://asas907595-jpg.github.io/youth-housing-kit/sitemap.xml

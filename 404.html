@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>페이지를 찾을 수 없습니다 — 404 | 청년주거랩</title>
+<meta name="description" content="요청하신 페이지를 찾을 수 없습니다. 청년주거랩의 HUG 보증 진단, 버팀목 한도 계산기, 전세 계약 가이드로 이동하세요.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230284c7'/%3E%3Cpath d='M16 31 32 18l16 13M22 29v17h20V29' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<script>
+(function () {
+  var p = window.location.pathname, m = "/youth-housing-kit/", i = p.indexOf(m);
+  var b = i >= 0 ? p.slice(0, i + m.length) : "/";
+  document.write('<link rel="stylesheet" href="' + b + 'css/style.css">');
+})();
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./index.html" data-base-link aria-label="청년주거랩 홈">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.2 12 4l9 7.2"/><path d="M5.5 9.8V20h13V9.8"/><path d="m9 14.6 2 2 4-4"/></svg></span>
+      <span class="brand-text"><span class="brand-name">청년주거랩</span><span class="brand-en">YouthHousing Kit</span></span>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="section">
+    <div class="wrap narrow center" style="padding:40px 0">
+      <div class="stamp" style="display:inline-block;margin-bottom:18px">404 · NOT FOUND</div>
+      <h1 style="font-size:clamp(2rem,5vw,3rem);letter-spacing:-.03em;margin:0 0 14px">이 페이지는<br class="br-m"> 없거나 옮겨졌습니다</h1>
+      <p style="color:var(--muted);max-width:34em;margin:0 auto 26px">주소를 다시 확인하거나, 아래에서 필요한 계산기·가이드로 이동하세요. 링크가 깨졌다면 알려 주시면 고치겠습니다.</p>
+      <div class="hero-actions" style="justify-content:center">
+        <a class="btn btn-primary" href="./index.html" data-base-link>홈으로</a>
+        <a class="btn btn-ghost" href="./calculators/hug-guarantee.html" data-base-link>HUG 보증 진단</a>
+        <a class="btn btn-ghost" href="./guides/index.html" data-base-link>가이드 보기</a>
+      </div>
+
+      <div class="grid-3" style="margin-top:38px;text-align:left">
+        <a class="card" href="./calculators/index.html" data-base-link><h3>계산기 4종</h3><p>보증·버팀목·청약·전월세.</p><span class="card-foot">열기</span></a>
+        <a class="card" href="./guides/index.html" data-base-link><h3>가이드 6편</h3><p>126% 룰부터 갱신까지.</p><span class="card-foot">읽기</span></a>
+        <a class="card" href="./contact.html" data-base-link><h3>문의</h3><p>깨진 링크·오류 제보.</p><span class="card-foot">보내기</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-bottom" style="border-top:0;margin-top:0">
+      <span>© <span id="year">2026</span> 청년주거랩 · YouthHousing Kit</span>
+      <span>문의 asas907593@gmail.com</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  // GitHub Pages의 /youth-housing-kit/ 서브패스와 커스텀 도메인 루트 모두에서 동작하도록
+  // 404가 뜬 실제 URL을 기준으로 사이트 루트를 계산해 링크를 보정합니다.
+  var path = window.location.pathname;
+  var marker = "/youth-housing-kit/";
+  var idx = path.indexOf(marker);
+  var base = idx >= 0 ? path.slice(0, idx + marker.length) : "/";
+  var links = document.querySelectorAll("[data-base-link]");
+  for (var i = 0; i < links.length; i++) {
+    var href = links[i].getAttribute("href") || "";
+    if (href.indexOf("./") === 0) { links[i].setAttribute("href", base + href.slice(2)); }
+  }
+  var y = document.getElementById("year");
+  if (y) { y.textContent = String(new Date().getFullYear()); }
+})();
+</script>
+</body>
+</html>

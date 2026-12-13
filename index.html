@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>청년주거랩 — HUG 전세보증보험 126% 진단 · 청년 버팀목 · 청년주택드림 계산기</title>
+<meta name="description" content="공시가격·보증금·근저당만 넣으면 HUG 전세보증금반환보증 가입 가능성과 보증료를 바로 계산합니다. 청년 버팀목 전세대출 한도·금리, 청년주택드림 청약통장, 전월세 전환율까지 2026년 기준으로 정리했습니다.">
+<link rel="canonical" href="https://asas907595-jpg.github.io/youth-housing-kit/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="청년주거랩 — 전세보증보험 126% 진단과 주거지원 계산기">
+<meta property="og:description" content="HUG 보증 가입 가능성, 청년 버팀목 한도, 청년주택드림 청약통장, 전월세 전환율을 한 곳에서 숫자로 확인하세요.">
+<meta property="og:url" content="https://asas907595-jpg.github.io/youth-housing-kit/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230284c7'/%3E%3Cpath d='M16 31 32 18l16 13M22 29v17h20V29' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./css/style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2724184968728867" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"청년주거랩","alternateName":"YouthHousing Kit","url":"https://asas907595-jpg.github.io/youth-housing-kit/","inLanguage":"ko-KR","description":"HUG 전세보증금반환보증·청년 버팀목 전세대출·청년주택드림 청약통장·전월세 전환율 계산기와 주거지원 가이드"}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./index.html" aria-label="청년주거랩 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.2 12 4l9 7.2"/><path d="M5.5 9.8V20h13V9.8"/><path d="m9 14.6 2 2 4-4"/></svg>
+      </span>
+      <span class="brand-text"><span class="brand-name">청년주거랩</span><span class="brand-en">YouthHousing Kit</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="site-nav"><span></span></button>
+    <nav class="nav" id="site-nav" aria-label="주요 메뉴">
+      <a href="./calculators/index.html">계산기</a>
+      <a href="./guides/index.html">가이드</a>
+      <a href="./index.html#diagnose">126% 진단</a>
+      <a href="./about.html">소개</a>
+      <a class="nav-cta" href="./calculators/hug-guarantee.html">보증 가입 진단</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot"></span>2026년 12월 기준 · 전세 계약 전 3분 점검</span>
+        <h1>전세보증보험 <em>126%</em>,<br class="br-m"> 내 집은 될까?</h1>
+        <p class="lead">공시가격과 전세보증금, 근저당만 넣으면 HUG 보증 가입 가능성과 예상 보증료가 바로 나옵니다. 버팀목 대출 한도와 청년주택드림 청약통장까지, 계약 전에 확인할 숫자를 한곳에 모았습니다.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#diagnose">126% 빠른 진단</a>
+          <a class="btn btn-ghost" href="./calculators/jeonse-loan.html">버팀목 한도 계산</a>
+        </div>
+        <div class="hero-meta">
+          <span>보증료율 <b>연 0.097~0.211%</b></span>
+          <span>버팀목 금리 <b>연 2.2~3.3%</b></span>
+          <span>전월세전환 상한 <b>연 5.25%</b></span>
+        </div>
+      </div>
+
+      <div class="diag-card" id="diagnose">
+        <div class="diag-head">
+          <h2>HUG 보증 126% 빠른 진단</h2>
+          <span class="stamp">3-SEC CHECK</span>
+        </div>
+        <p class="diag-sub">빌라·오피스텔은 공시가격 × 140% × 90% = 126%가 기준선입니다.</p>
+        <form id="quick-form" novalidate>
+          <div class="field">
+            <label for="q-type">주택 유형</label>
+            <div class="input-wrap">
+              <select id="q-type" name="q-type">
+                <option value="villa">빌라 · 다세대 · 연립</option>
+                <option value="officetel">주거용 오피스텔</option>
+                <option value="apartment">아파트</option>
+                <option value="house">단독 · 다가구</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="q-public">공시가격 <span class="hint">부동산공시가격알리미</span></label>
+            <div class="input-wrap"><input id="q-public" name="q-public" type="number" inputmode="numeric" min="0" step="100" placeholder="예: 20000" value="20000"><span class="unit">만원</span></div>
+          </div>
+          <div class="field">
+            <label for="q-deposit">전세보증금 <span class="hint">계약서 금액</span></label>
+            <div class="input-wrap"><input id="q-deposit" name="q-deposit" type="number" inputmode="numeric" min="0" step="100" placeholder="예: 25000" value="25000"><span class="unit">만원</span></div>
+          </div>
+          <div class="field">
+            <label for="q-senior">선순위 근저당 <span class="hint">등기부 을구 채권최고액</span></label>
+            <div class="input-wrap"><input id="q-senior" name="q-senior" type="number" inputmode="numeric" min="0" step="100" placeholder="없으면 0" value="0"><span class="unit">만원</span></div>
+          </div>
+          <div class="diag-result" id="q-verdict">
+            <div class="result-top"><span class="result-badge">진단</span><span class="result-title" id="q-title">보증 가입 가능성이 있습니다</span></div>
+            <div class="result-main" id="q-limit">2억 5,200만 원</div>
+            <div class="result-sub">보증한도 · 공시가격 대비 <b id="q-ratio">125.0%</b></div>
+            <p class="result-note" id="q-note">공시가격의 126% 선 안에 있습니다.</p>
+          </div>
+          <a class="btn btn-indigo" href="./calculators/hug-guarantee.html" style="width:100%;margin-top:14px">보증료까지 정확히 계산</a>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tight">
+    <div class="wrap">
+      <div class="grid-4">
+        <div class="fact"><dt>공시가격 126%</dt><dd>공시 2억 → 보증금 2억 5,200만</dd></div>
+        <div class="fact"><dt>보증금 상한</dt><dd>수도권 7억 · 그 외 5억</dd></div>
+        <div class="fact"><dt>신청 기한</dt><dd>계약기간의 1/2 지나기 전</dd></div>
+        <div class="fact"><dt>버팀목 한도</dt><dd>신규 계약 최대 1억 5,000만</dd></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">Calculators</div>
+          <h2>숫자로 먼저 확인하는 4가지</h2>
+          <p>계약 전에 알아야 할 금액을 입력값 그대로 계산합니다.</p>
+        </div>
+        <a class="btn btn-ghost btn-sm" href="./calculators/index.html">전체 계산기</a>
+      </div>
+      <div class="grid-4">
+        <a class="card" href="./calculators/hug-guarantee.html">
+          <span class="card-icon">126</span>
+          <span class="card-tag">HUG</span>
+          <h3>전세보증보험 가입 진단</h3>
+          <p>공시가격 126% 룰, 선순위 채권, 부채비율을 반영해 가입 가능 여부와 보증료를 계산합니다.</p>
+          <span class="card-foot">진단하기</span>
+        </a>
+        <a class="card" href="./calculators/jeonse-loan.html">
+          <span class="card-icon indigo">억</span>
+          <span class="card-tag">버팀목</span>
+          <h3>청년 버팀목 한도·이자</h3>
+          <p>소득 구간별 금리와 보증금 80% 규칙, 호당 한도로 실제 대출액과 월 이자를 계산합니다.</p>
+          <span class="card-foot">계산하기</span>
+        </a>
+        <a class="card" href="./calculators/dream-account.html">
+          <span class="card-icon">4.5</span>
+          <span class="card-tag">청약</span>
+          <h3>청년주택드림 시뮬레이터</h3>
+          <p>통장 금리·소득공제·비과세와 당첨 후 2%대 전용 대출 상환액을 함께 봅니다.</p>
+          <span class="card-foot">시뮬레이션</span>
+        </a>
+        <a class="card" href="./calculators/rent-check.html">
+          <span class="card-icon indigo">㎡</span>
+          <span class="card-tag">전월세</span>
+          <h3>전환율·관리비 진단</h3>
+          <p>법정 전월세전환율 상한과 실제 제안 월세를 비교하고, 관리비 항목을 ㎡당으로 점검합니다.</p>
+          <span class="card-foot">진단하기</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap grid-2" style="align-items:start">
+      <div>
+        <div class="kicker">Before you sign</div>
+        <h2 style="font-size:1.7rem;letter-spacing:-.025em;margin-bottom:14px">계약 전 3단계, 이 순서로 보세요</h2>
+        <ol class="steps">
+          <li>
+            <h3>등기부등본과 공시가격을 먼저 뗀다</h3>
+            <p>갑구의 압류·가압류·경매신청, 을구의 근저당 채권최고액을 확인합니다. 공시가격은 부동산공시가격알리미에서 주소로 조회합니다.</p>
+          </li>
+          <li>
+            <h3>126%와 보증한도를 계산한다</h3>
+            <p>근저당이 없다면 보증금이 공시가격의 126% 이하인지, 있다면 <b>(근저당 + 보증금) ≤ 주택가격 × 90%</b>인지 봅니다.</p>
+          </li>
+          <li>
+            <h3>자금 조달과 반환 보증을 함께 설계한다</h3>
+            <p>버팀목 대출 한도와 자기자금을 계산하고, 잔금일·전입신고일 중 늦은 날부터 계약기간 절반이 지나기 전에 보증을 신청합니다.</p>
+          </li>
+        </ol>
+      </div>
+      <div class="card" style="background:linear-gradient(180deg,#fff, #f7f2e8)">
+        <div class="kicker">2026 What's new</div>
+        <h3 style="font-size:1.2rem">올해 바뀐 제도 3가지</h3>
+        <ul class="checklist" style="margin-top:10px">
+          <li><span><b>청년주택드림 소득기준 완화</b>2026년 11월 30일부터 연소득 7,000만 원 이하까지 가입할 수 있습니다.</span></li>
+          <li><span><b>버팀목 신규 계약 한도 1억 5,000만 원</b>2025년 6월 27일까지 체결한 계약은 종전 2억 원 기준이 적용됩니다.</span></li>
+          <li><span><b>전월세전환 상한 5.25%</b>기준금리 3.25%에 2%p를 더한 비율이 적용됩니다(2026.11.26 이후).</span></li>
+        </ul>
+        <a class="btn btn-ghost btn-sm" href="./guides/index.html" style="margin-top:16px;align-self:flex-start">바뀐 내용 자세히 보기</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">Guides</div>
+          <h2>계약서에 도장 찍기 전 읽는 글</h2>
+          <p>공식 기준과 실제 서류 확인 순서를 함께 담았습니다.</p>
+        </div>
+        <a class="btn btn-ghost btn-sm" href="./guides/index.html">가이드 전체</a>
+      </div>
+      <div class="grid-3">
+        <a class="card" href="./guides/hug-126-rule.html">
+          <span class="card-tag">HUG · 등기부</span>
+          <h3>126% 룰과 깡통전세 피하는 등기부 읽기</h3>
+          <p>공시가격 140%가 왜 126%가 되는지, 근저당이 있을 때 한도가 어떻게 줄어드는지 예시로 설명합니다.</p>
+          <span class="card-foot">읽기</span>
+        </a>
+        <a class="card" href="./guides/jeonse-loan-guide.html">
+          <span class="card-tag">버팀목</span>
+          <h3>청년 버팀목 자격·서류·한도 전략</h3>
+          <p>소득 5,000만 원, 만 19~34세 요건과 1억 5,000만 원 한도를 채우는 서류 준비 순서.</p>
+          <span class="card-foot">읽기</span>
+        </a>
+        <a class="card" href="./guides/dream-account-guide.html">
+          <span class="card-tag">청약통장</span>
+          <h3>청년주택드림 전환, 손해 보지 않는 방법</h3>
+          <p>기존 청약통장의 가입기간·납입횟수를 승계하는 전환 신규 절차와 비과세 조건.</p>
+          <span class="card-foot">읽기</span>
+        </a>
+        <a class="card" href="./guides/first-contract-checklist.html">
+          <span class="card-tag">첫 계약</span>
+          <h3>사회초년생 원룸·오피스텔 체크리스트</h3>
+          <p>확정일자와 전입신고, 대항력이 생기는 시점과 잔금 당일 해야 할 일을 순서대로.</p>
+          <span class="card-foot">읽기</span>
+        </a>
+        <a class="card" href="./guides/sme-youth-loan.html">
+          <span class="card-tag">중기청</span>
+          <h3>중소기업 취업청년 전세대출 연장·대환</h3>
+          <p>연장 횟수, 이직 시 조건, 버팀목으로 갈아타는 타이밍을 정리했습니다.</p>
+          <span class="card-foot">읽기</span>
+        </a>
+        <a class="card" href="./guides/lease-report-renewal.html">
+          <span class="card-tag">갱신</span>
+          <h3>전월세 신고제와 갱신청구권 5%</h3>
+          <p>신고 대상과 기한, 갱신청구권 사용 시 임대료 5% 상한 계산법.</p>
+          <span class="card-foot">읽기</span>
+        </a>
+      </div>
+      <div class="callout tip" style="margin-top:26px">
+        <b>계산 결과를 그대로 믿기 전에</b>
+        <p>보증 가입과 대출 승인은 금액 요건만으로 결정되지 않습니다. 등기부 권리관계, 전입세대, 건축물대장 위반 표기, 임대인의 보증금지 대상 여부까지 확인해야 합니다. 본 사이트는 공개 기준을 정리한 참고 자료이며 최종 심사를 대신하지 않습니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tight">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>주소 하나로 126%부터 확인하세요</h2>
+          <p>공시가격과 보증금만 있으면 3초. 보증료와 자기자금까지 이어서 계산합니다.</p>
+        </div>
+        <a class="btn" href="./calculators/hug-guarantee.html">정밀 진단 시작</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.2 12 4l9 7.2"/><path d="M5.5 9.8V20h13V9.8"/><path d="m9 14.6 2 2 4-4"/></svg></span><span class="brand-text"><span class="brand-name">청년주거랩</span><span class="brand-en">YouthHousing Kit</span></span></a>
+        <p>청년·사회초년생이 전세 계약 전에 확인해야 할 HUG 보증, 버팀목 대출, 청약통장, 전월세 전환을 숫자로 정리합니다.</p>
+      </div>
+      <div class="footer-col">
+        <h3>계산기</h3>
+        <ul>
+          <li><a href="./calculators/hug-guarantee.html">HUG 보증 진단</a></li>
+          <li><a href="./calculators/jeonse-loan.html">버팀목 한도</a></li>
+          <li><a href="./calculators/dream-account.html">청년주택드림</a></li>
+          <li><a href="./calculators/rent-check.html">전월세 전환</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>가이드</h3>
+        <ul>
+          <li><a href="./guides/hug-126-rule.html">126% 룰</a></li>
+          <li><a href="./guides/jeonse-loan-guide.html">버팀목 자격</a></li>
+          <li><a href="./guides/dream-account-guide.html">청년주택드림</a></li>
+          <li><a href="./guides/first-contract-checklist.html">첫 계약 체크리스트</a></li>
+          <li><a href="./guides/sme-youth-loan.html">중기청 연장</a></li>
+          <li><a href="./guides/lease-report-renewal.html">갱신청구권</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>안내</h3>
+        <ul>
+          <li><a href="./about.html">사이트 소개</a></li>
+          <li><a href="./contact.html">문의하기</a></li>
+          <li><a href="./privacy.html">개인정보처리방침</a></li>
+          <li><a href="./terms.html">이용약관</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="disclaimer">본 사이트의 계산 결과는 공개된 기준을 바탕으로 한 참고 자료이며, 금융기관·보증기관의 실제 심사 결과나 법적 효력을 대신하지 않습니다. 제도와 금리는 고시에 따라 달라질 수 있으므로 신청 전 주택도시기금 기금e든든·HUG(1566-9009)·은행 창구에서 최종 확인하세요.</p>
+    <div class="footer-bottom"><span>© <span id="year">2026</span> 청년주거랩 · YouthHousing Kit</span><span>문의 asas907593@gmail.com</span></div>
+  </div>
+</footer>
+
+<script src="./js/core.js"></script>
+<script src="./js/app.js"></script>
+</body>
+</html>
